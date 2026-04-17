@@ -1,6 +1,13 @@
 # Google Sheets MCP
 Model Context Protocol (MCP) integration with Google Sheets
 
+## Run the server
+```bash
+uv run server.py
+```
+
+> Note: Remember to use a UABC linked account to can authenticate with Google Sheets
+
 ## Features
 This integration allows the LLM to 
 - List all the spreadsheets of the user
